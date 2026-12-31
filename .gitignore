@@ -1,0 +1,13 @@
+# Local data and build artifacts
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.zip
+*.pkl
+*.part
+jobshop1.txt
+wm811k_features.csv
+wm811k_split_manifest.csv
+wm_fixed_test_predictions.csv
+fixed_test_predictions.csv
+wm_training_examples.png

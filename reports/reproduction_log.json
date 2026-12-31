@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-31",
+  "python": "3.12.16",
+  "source_sha256": "1d04fccb3dd3176b276878b926b20fead7e077c5751e4d353ea9741a5e7b5c65",
+  "original_and_rerun": [
+    {
+      "file": "wm_audit_results.json",
+      "original_sha256": "a4e1033cac61423900def124fe1cc90f52ea43df5052a7c84ca06766e094c661",
+      "rerun_sha256": "8c8dda1b463b7bc80881c219d9ef843f5a91f8fdb530552577800988adf6b19e",
+      "byte_equal": false
+    },
+    {
+      "file": "wm_model_results.json",
+      "original_sha256": "4fce5832c403ff21adc380ce5d6c8ae4352ef00e8443cc9d6d43b9cc2b42061e",
+      "rerun_sha256": "0986e33e0cb6c5f415aee25c50c32bf57c1f82bbf9a77a00c443ebed1196a727",
+      "byte_equal": false
+    }
+  ],
+  "scope": "Full source rerun, same split manifest, test/class metrics and confusion; feature/prediction CSV hashes differ."
+}

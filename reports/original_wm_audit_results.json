@@ -1,0 +1,123 @@
+{
+  "source": "https://www.kaggle.com/datasets/qingyi/wm811k-wafer-map",
+  "source_sha256": "1d04fccb3dd3176b276878b926b20fead7e077c5751e4d353ea9741a5e7b5c65",
+  "shape": [
+    811457,
+    6
+  ],
+  "labels": {
+    "": 638507,
+    "none": 147431,
+    "Edge-Ring": 9680,
+    "Edge-Loc": 5189,
+    "Center": 4294,
+    "Loc": 3593,
+    "Scratch": 1193,
+    "Random": 866,
+    "Donut": 555,
+    "Near-full": 149
+  },
+  "lot_count": 46293,
+  "vendor_split": {
+    "": 638507,
+    "Test": 118595,
+    "Training": 54355
+  },
+  "labeled": 172950,
+  "invalid_labeled": 0,
+  "duplicate_rows_beyond_first": 3252,
+  "duplicate_hash_groups": 3250,
+  "conflicting_hash_groups": 14,
+  "conflicting_rows": 28,
+  "conflict_class_counts": {
+    "none": 11,
+    "Edge-Loc": 9,
+    "Center": 3,
+    "Loc": 3,
+    "Edge-Ring": 2
+  },
+  "cleaned_defect_maps": 25411,
+  "cleaned_defect_lots": 8017,
+  "split_counts": {
+    "train": 15246,
+    "test": 5083,
+    "validation": 5082
+  },
+  "split_lots": {
+    "train": 4814,
+    "validation": 1603,
+    "test": 1600
+  },
+  "class_split": {
+    "train": {
+      "Center": 2571,
+      "Donut": 333,
+      "Edge-Loc": 3091,
+      "Edge-Ring": 5803,
+      "Loc": 2144,
+      "Near-full": 84,
+      "Random": 511,
+      "Scratch": 709
+    },
+    "validation": {
+      "Center": 857,
+      "Donut": 111,
+      "Edge-Loc": 1030,
+      "Edge-Ring": 1934,
+      "Loc": 714,
+      "Near-full": 28,
+      "Random": 171,
+      "Scratch": 237
+    },
+    "test": {
+      "Center": 858,
+      "Donut": 111,
+      "Edge-Loc": 1030,
+      "Edge-Ring": 1935,
+      "Loc": 714,
+      "Near-full": 29,
+      "Random": 170,
+      "Scratch": 236
+    }
+  },
+  "feature_names": [
+    "defect_fraction",
+    "radial_0_rate",
+    "radial_0_share",
+    "radial_1_rate",
+    "radial_1_share",
+    "radial_2_rate",
+    "radial_2_share",
+    "radial_3_rate",
+    "radial_3_share",
+    "angular_0_rate",
+    "angular_0_share",
+    "angular_1_rate",
+    "angular_1_share",
+    "angular_2_rate",
+    "angular_2_share",
+    "angular_3_rate",
+    "angular_3_share",
+    "angular_4_rate",
+    "angular_4_share",
+    "angular_5_rate",
+    "angular_5_share",
+    "angular_6_rate",
+    "angular_6_share",
+    "angular_7_rate",
+    "angular_7_share",
+    "near_edge_rate",
+    "near_edge_share",
+    "interior_rate",
+    "interior_share",
+    "centroid_r",
+    "radial_mean",
+    "radial_std",
+    "edge_mean",
+    "anisotropy",
+    "spread"
+  ],
+  "n_features": 35,
+  "manifest_sha256": "97cd911549cdf8480e1a05b28b3a10a2bc0c7cffb4db549d9c7857bed0ba2a16",
+  "features_sha256": "f9afcce87e236b614c961413790dec61e3cbced353bf4cbe88c13da27cc4a03f"
+}

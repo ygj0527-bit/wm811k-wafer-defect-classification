@@ -1,0 +1,104 @@
+{
+  "test_maps": 5083,
+  "correct": 4165,
+  "accuracy": 0.8193979933110368,
+  "macro_f1": 0.7955379890946521,
+  "balanced_accuracy": 0.8201114109528598,
+  "class_metrics": [
+    {
+      "class": "Center",
+      "support": 858,
+      "recall": 0.9522144522144522,
+      "precision": 0.9231638418079096,
+      "f1": 0.9374641422834193
+    },
+    {
+      "class": "Donut",
+      "support": 111,
+      "recall": 0.8558558558558559,
+      "precision": 0.7364341085271318,
+      "f1": 0.7916666666666666
+    },
+    {
+      "class": "Edge-Loc",
+      "support": 1030,
+      "recall": 0.8223300970873786,
+      "precision": 0.6908646003262643,
+      "f1": 0.750886524822695
+    },
+    {
+      "class": "Edge-Ring",
+      "support": 1935,
+      "recall": 0.8656330749354005,
+      "precision": 0.9841363102232668,
+      "f1": 0.9210888094583448
+    },
+    {
+      "class": "Loc",
+      "support": 714,
+      "recall": 0.5742296918767507,
+      "precision": 0.7454545454545455,
+      "f1": 0.6487341772151899
+    },
+    {
+      "class": "Near-full",
+      "support": 29,
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1": 1.0
+    },
+    {
+      "class": "Random",
+      "support": 170,
+      "recall": 0.9058823529411765,
+      "precision": 0.8235294117647058,
+      "f1": 0.8627450980392157
+    },
+    {
+      "class": "Scratch",
+      "support": 236,
+      "recall": 0.5847457627118644,
+      "precision": 0.368,
+      "f1": 0.45171849427168576
+    }
+  ],
+  "top_confusions": [
+    {
+      "actual": "Edge-Ring",
+      "predicted": "Edge-Loc",
+      "count": 236
+    },
+    {
+      "actual": "Loc",
+      "predicted": "Scratch",
+      "count": 138
+    },
+    {
+      "actual": "Loc",
+      "predicted": "Edge-Loc",
+      "count": 91
+    },
+    {
+      "actual": "Edge-Loc",
+      "predicted": "Scratch",
+      "count": 72
+    },
+    {
+      "actual": "Edge-Loc",
+      "predicted": "Loc",
+      "count": 62
+    }
+  ],
+  "lot_bootstrap_95": {
+    "n_replicates": 2000,
+    "accuracy": [
+      0.7986978151820016,
+      0.8379119711513687
+    ],
+    "macro_f1": [
+      0.7760031692089349,
+      0.8111828734006687
+    ]
+  },
+  "note": "Aggregate audit; optional lot bootstrap is descriptive uncertainty for this held-out population, not new-fab validation."
+}
